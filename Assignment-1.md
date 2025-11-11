@@ -69,4 +69,10 @@ single command.
 
 
 14. Display files in reverse order sorted by modification time.
+
+<img width="645" height="399" alt="image" src="https://github.com/user-attachments/assets/dc4bd3d0-c163-499f-82ed-0824f4640e6e" />
+
+
 15. Display the content of calendar file on the screen.
+
+<img width="963" height="850" alt="image" src="https://github.com/user-attachments/assets/f23c5b74-d076-4bd1-8098-ca453ab1128a" />
