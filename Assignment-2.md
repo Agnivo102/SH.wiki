@@ -56,71 +56,49 @@
 
 
 12. Update the modification timestamp of log1.txt without changing its contents.
+
+
 13. Display the content of the file /etc/oratab on the terminal.
+
+<img width="803" height="717" alt="image" src="https://github.com/user-attachments/assets/50aa674f-23ff-4cf1-b2be-3e2336891bb3" />
+
+
 14. Combine the content of part1.txt and part2.txt into a new file named final.txt.
+
+<img width="575" height="158" alt="image" src="https://github.com/user-attachments/assets/46a83704-6797-43a9-b03a-dedc187364dc" />
+
+
 15. Count the number of lines, words, and characters in a file named /var/log
+
+
+
 16. Display only the number of lines in /etc/services.
 17. Find all lines containing the word “error” inside /var/log.
 18. Search recursively for the keyword “error” inside /var/log.
 19. Count how many times the word “failed” appears in auth.log.
 20. Copy a file named part1.txt from home location to /backup /.
 21. Copy an entire directory /scripts (including its contents) to /backup/scripts/.
+
+<img width="589" height="105" alt="image" src="https://github.com/user-attachments/assets/37a5df1b-587c-4ba2-9e52-b0080e4d8546" />
+
+
 22. Rename the file part1.txt to data_old.txt.
-23. Move all .txt files from home directory tohome directory/backup.
+
+<img width="573" height="129" alt="image" src="https://github.com/user-attachments/assets/f87b7a06-fca5-48ae-aef6-4a4b38de8057" />
+
+
+23. Move all .txt files from home directory to home a directory. 
+
+<img width="551" height="282" alt="image" src="https://github.com/user-attachments/assets/6ff21e75-ca4b-48f7-82b3-e0517611d674" />
+
+
 24. Display the full calendar for the year 2026.
+
+<img width="725" height="725" alt="image" src="https://github.com/user-attachments/assets/8126b563-1105-4239-8e15-b294e340df3c" />
+
+
 25. Show the calendar for the current month along with the previous and next month.
 
-1. pwd
-2. cd /etc
-pwd
 
-3. cd
-cd usr/bin
-pwd
-
-4. cd..
-
-5. cd
-
-6. ls -al
-
-7. ls -l
-
-8. ls -tl /var/log/
-
-9. mkdir backup_files
-
-10. mkdir -p directory/projects/java/src
-
-11. touch log1.txt
-touch log2.txt
-touch log3.txt
-
-12. 
-
-13. cat /etc/oratab
-
-14. cat part1.txt part2.txt > final.txt
-
-15. wc /var/log
-
-16. wc -l /var/log
-
-17. grep error /var/log
-
-18. grep -R error /var/log
-
-19. grep failed auth.log | wc -l
-
-20. cp part1.txt /backup/
-
-21. cp -r 1st_directory /backup/scripts/
-
-22. mv part1.txt data_old.txt
-
-23. ls -l | grep txt | mv directory/backup
-
-24. cal 2026
-
-25. cal 10 11 12 2025
+<img width="668" height="232" alt="image" src="https://github.com/user-attachments/assets/387b0981-e840-43e3-9093-b481d3cfa8d0" />
 
