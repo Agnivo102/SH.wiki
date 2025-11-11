@@ -25,3 +25,58 @@ command.
 23. Move all .txt files from home directory tohome directory/backup.
 24. Display the full calendar for the year 2026.
 25. Show the calendar for the current month along with the previous and next month.
+
+1. pwd
+2. cd /etc
+pwd
+
+3. cd
+cd usr/bin
+pwd
+
+4. cd..
+
+5. cd
+
+6. ls -al
+
+7. ls -l
+
+8. ls -tl /var/log/
+
+9. mkdir backup_files
+
+10. mkdir -p directory/projects/java/src
+
+11. touch log1.txt
+touch log2.txt
+touch log3.txt
+
+12. 
+
+13. cat /etc/oratab
+
+14. cat part1.txt part2.txt > final.txt
+
+15. wc /var/log
+
+16. wc -l /var/log
+
+17. grep error /var/log
+
+18. grep -R error /var/log
+
+19. grep failed auth.log | wc -l
+
+20. cp part1.txt /backup/
+
+21. cp -r 1st_directory /backup/scripts/
+
+22. mv part1.txt data_old.txt
+
+23. ls -l | grep txt | mv directory/backup
+
+24. cal 2026
+
+25. cal 10 11 12 2025
+
