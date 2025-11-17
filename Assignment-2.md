@@ -57,6 +57,7 @@
 
 12. Update the modification timestamp of log1.txt without changing its contents.
 
+touch log1.txt. Thie will do it. 
 
 13. Display the content of the file /etc/oratab on the terminal.
 
