@@ -1,3 +1,11 @@
+
+
+ps = process status
+-e = show all processes
+-f = show full format (more columns)
+
+
+
 ps -f: Display all the processes owned by me. 
 
 <img width="675" height="88" alt="image" src="https://github.com/user-attachments/assets/6ee215d4-e512-482c-9ef1-fc7d258bc919" />
