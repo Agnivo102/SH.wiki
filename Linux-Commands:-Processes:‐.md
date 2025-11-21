@@ -15,3 +15,5 @@ ps -ef :- Display all the processes even the root ones.
 
 
 <img width="1064" height="847" alt="image" src="https://github.com/user-attachments/assets/8eb4e832-c48a-42da-81e7-2d14d589aac9" />
+
+1st column is who started the process. 
