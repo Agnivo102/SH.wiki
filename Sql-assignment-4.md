@@ -127,11 +127,50 @@ Select job_id, sum(salary) from employees group by job_id having sum(salary) > 1
 Display locations having more than 2 departments 
 
 
+ select l.location_id, l.street_address, l.postal_code, count(d.department_id) from locations l inner join departments d on d.location_id = l.location_id group by l.location_id, l.street_address, l.postal_code having count(d.department_id) > 2
+
+
+<img width="825" height="252" alt="image" src="https://github.com/user-attachments/assets/816d911d-34d0-40e4-8114-41f1b12476e2" />
 
 
 
 Display the details of employees who earn more than the average salary of their department.
+
+select e.employee_id, e.first_name || ' ' || e.last_name "Full Name", e.salary from employees e, (select avg(salary) sal, department_id dept from employees group by department_id) d where e.salary > d.sal and e.department_id = d.dept;
+
+<img width="829" height="681" alt="image" src="https://github.com/user-attachments/assets/e420ea3e-448c-4fc8-af66-4b3a55d156ba" />
+
+
+
 Find employees whose salary is greater than the average salary of all employees.
+
+select employee_id, first_name || ' ' || last_name "Full Name", salary from employees where salary > (select avg(salary) from employees);
+
+
+<img width="868" height="648" alt="image" src="https://github.com/user-attachments/assets/8829fdd4-ab45-4e34-b976-3048db5facf0" />
+
+
+
 Display the department name and average salary of those departments where the average salary is greater than the company-wide average.
+
+select d.department_name, avg(e.salary) from departments d inner join employees e on d.department_id = e.department_id group by d.department_name having avg(e.salary) > (select avg(salary) from employees);
+
+<img width="1896" height="305" alt="image" src="https://github.com/user-attachments/assets/34240e60-d375-4218-8401-81e88fa1d19f" />
+
+
 List the employees who have the highest salary in their respective departments.
+
+select e.department_id, e.employee_id, e.first_name || ' ' || e.last_name "Full Name", e.salary from employees e, (select max(salary) sal, department_id dept from employees group by department_id) d where e.department_id = d.dept and e.salary = d.sal;
+
+<img width="1896" height="385" alt="image" src="https://github.com/user-attachments/assets/8f5477cf-0631-4b1d-9a4a-157fd6575b71" />
+
+
 Display the employees whose salary is less than the minimum salary of department 90.
+
+select employee_id, first_name || ' ' || last_name "Full Name", salary from employees where salary < (select min(salary) from employees where department_id = 90);
+
+
+<img width="1790" height="804" alt="image" src="https://github.com/user-attachments/assets/8abe40a0-18d2-413f-a156-ea58f5f8da62" />
+
+
+
