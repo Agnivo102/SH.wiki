@@ -122,6 +122,12 @@ select concat(rpad(first_name, length(first_name)+1), last_name) "Full name", to
 
 Display the employee name, hire_date, and next Monday after hire_date
 
+<img width="684" height="48" alt="image" src="https://github.com/user-attachments/assets/fe9f99ce-cc60-4fea-8b86-cb4b201d94f0" />
+
+
+
+ select first_name || ' ' || lastg_name "Full Name", hire_date + (select where extract(day from hire_date) like 'monday'
+
 
 
 
@@ -162,4 +168,7 @@ Display the employee name, hire_date, and add 6 months to hire_date using ADD_MO
 
 Display the employee name and the day name (e.g., Monday, Tuesday) of their hire_date
 
+ select first_name || ' ' || last_name "Full Name", to_char(hire_date, 'Day') from employees;
+
+<img width="1116" height="843" alt="image" src="https://github.com/user-attachments/assets/745e121f-abd4-4350-9630-719e7cd0e9c5" />
 
